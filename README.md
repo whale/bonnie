@@ -54,7 +54,7 @@ Deliberately minimal. Pinned to exact versions.
 | `@11ty/eleventy` | 3.0.0 | Static site generator |
 | `js-yaml` | 4.1.0 | Reads content YAML files |
 
-Node version pinned in `.nvmrc` (v20).
+Node version pinned in `.nvmrc` (v22).
 
 ### Adding a New Content Field
 
