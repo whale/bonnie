@@ -13,6 +13,7 @@ One-page website for a relationship coaching practice. The client (Bonnie) is a 
 - `.pages.yml` — Pages CMS field config. Defines what Bonnie sees in the editor.
 - `.eleventy.js` — Build config. Copies images/CNAME, loads YAML data.
 - `.github/workflows/build.yml` — GitHub Action: build + deploy to GitHub Pages.
+- `.github/workflows/preview.yml` — puts every pull request on a preview link that opens on a phone. It never touches the live site.
 - `brief.md` — Original content strategy. Source of truth for tone and intent.
 - `EDITING.md` — Guide for Bonnie on how to edit the site.
 
